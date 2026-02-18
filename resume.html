@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alex Morgan - Resume</title>
+  <style>
+    :root {
+      --text: #222;
+      --muted: #666;
+      --accent: #0d6efd;
+      --surface: #ffffff;
+      --border: #e6e6e6;
+      --bg: #f5f7fb;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.45;
+    }
+
+    .page {
+      max-width: 860px;
+      margin: 28px auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 30px;
+      box-shadow: 0 4px 18px rgba(0, 0, 0, 0.05);
+    }
+
+    header {
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 14px;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 34px;
+      letter-spacing: 0.2px;
+    }
+
+    .role {
+      margin-top: 4px;
+      font-size: 18px;
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    .contact {
+      margin-top: 10px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .contact a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    section {
+      margin-top: 16px;
+    }
+
+    h2 {
+      font-size: 17px;
+      text-transform: uppercase;
+      letter-spacing: 0.9px;
+      margin: 0 0 10px;
+      color: #111;
+      border-left: 4px solid var(--accent);
+      padding-left: 8px;
+    }
+
+    p {
+      margin: 0 0 8px;
+    }
+
+    .item {
+      margin-bottom: 12px;
+    }
+
+    .item-head {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      align-items: baseline;
+      flex-wrap: wrap;
+    }
+
+    .item-head strong {
+      font-size: 15px;
+    }
+
+    .meta {
+      color: var(--muted);
+      font-size: 13px;
+      white-space: nowrap;
+    }
+
+    ul {
+      margin: 6px 0 0 18px;
+      padding: 0;
+    }
+
+    li {
+      margin-bottom: 5px;
+    }
+
+    .skills {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px 20px;
+      font-size: 14px;
+    }
+
+    .skills div::before {
+      content: "- ";
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    @media (max-width: 700px) {
+      .page {
+        margin: 0;
+        border-radius: 0;
+        border-left: none;
+        border-right: none;
+      }
+
+      .skills {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header>
+      <h1>Alex Morgan</h1>
+      <div class="role">Frontend Developer</div>
+      <div class="contact">
+        New York, NY | (555) 123-4567 | <a href="mailto:alex.morgan@email.com">alex.morgan@email.com</a> |
+        <a href="https://linkedin.com/in/alexmorgan">linkedin.com/in/alexmorgan</a> |
+        <a href="https://github.com/alexmorgan">github.com/alexmorgan</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Professional Summary</h2>
+      <p>
+        Detail-oriented frontend developer with 5+ years of experience building responsive web applications.
+        Strong in HTML, CSS, JavaScript, and React, with a focus on performance, accessibility, and clean user
+        experience.
+      </p>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+
+      <article class="item">
+        <div class="item-head">
+          <strong>Senior Frontend Developer - BrightPixel Labs</strong>
+          <span class="meta">Jan 2022 - Present</span>
+        </div>
+        <ul>
+          <li>Led development of reusable UI components, cutting feature delivery time by 30%.</li>
+          <li>Optimized application performance, improving Lighthouse score from 72 to 95.</li>
+          <li>Partnered with designers and backend engineers to deliver scalable customer-facing features.</li>
+        </ul>
+      </article>
+
+      <article class="item">
+        <div class="item-head">
+          <strong>Frontend Developer - NovaTech Solutions</strong>
+          <span class="meta">Aug 2019 - Dec 2021</span>
+        </div>
+        <ul>
+          <li>Built responsive dashboards in React for analytics and reporting workflows.</li>
+          <li>Integrated REST APIs and improved data-loading states for better usability.</li>
+          <li>Wrote unit and integration tests to reduce regressions in critical features.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+      <article class="item">
+        <div class="item-head">
+          <strong>TaskFlow - Productivity Web App</strong>
+          <span class="meta">React, TypeScript, Node.js</span>
+        </div>
+        <ul>
+          <li>Developed task planning tool with drag-and-drop boards and real-time updates.</li>
+          <li>Implemented authentication and role-based permissions for team collaboration.</li>
+        </ul>
+      </article>
+      <article class="item">
+        <div class="item-head">
+          <strong>Portfolio Website</strong>
+          <span class="meta">HTML, CSS, JavaScript</span>
+        </div>
+        <ul>
+          <li>Designed personal portfolio highlighting projects, case studies, and blog content.</li>
+          <li>Deployed with CI workflow and automated checks for code quality.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="item">
+        <div class="item-head">
+          <strong>B.S. in Computer Science - State University</strong>
+          <span class="meta">2015 - 2019</span>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Skills</h2>
+      <div class="skills">
+        <div>HTML5, CSS3, JavaScript (ES6+)</div>
+        <div>React, TypeScript, Next.js</div>
+        <div>Node.js, Express, REST APIs</div>
+        <div>Git, GitHub Actions, CI/CD</div>
+        <div>Testing: Jest, React Testing Library</div>
+        <div>Responsive Design and Accessibility (WCAG)</div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
